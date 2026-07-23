@@ -8,5 +8,5 @@ class Contact(Base):
 
     id =Column(Integer, primary_key=True, nullable=False)
     name =Column(String(15), nullable=False)
-    email = Column(String(15),nullable=False) #emailstr
-    message =Column(text)
+    email = Column(String(15),nullable=False) 
+    message =Column(String(100), nullable=False)
